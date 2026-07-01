@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎂 Happy Birthday Sayang!</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Poppins', cursive, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(145deg, #0b0a2a, #0d1b3e);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .card {
+      max-width: 850px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 56px;
+      padding: 40px 30px;
+      text-align: center;
+      border: 1px solid rgba(100, 149, 237, 0.25);
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(70, 130, 255, 0.2);
+      position: relative;
+      z-index: 10;
+    }
+
+    .gold-line {
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(90deg, #60a5fa, #3b82f6, #60a5fa);
+      margin: 10px auto 20px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #93c5fd, #3b82f6, #1d4ed8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 0 30px rgba(59, 130, 246, 0.3);
+      letter-spacing: 2px;
+      line-height: 1.2;
+    }
+
+    .sub {
+      color: #93c5fd;
+      font-size: 1.1rem;
+      font-weight: 300;
+      margin-top: 8px;
+      letter-spacing: 4px;
+    }
+
+    .cake-icon {
+      font-size: 90px;
+      display: block;
+      margin: 15px auto 10px;
+      animation: bounce 2s infinite ease-in-out;
+      filter: drop-shadow(0 10px 30px rgba(59, 130, 246, 0.5));
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-18px); }
+    }
+
+    .nama-pacar {
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: #fff;
+      margin: 5px 0 10px;
+      text-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+      letter-spacing: 2px;
+    }
+
+    .nama-pacar span {
+      color: #60a5fa;
+    }
+
+    .pesan {
+      color: #dbeafe;
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin: 25px 0 20px;
+      padding: 0 10px;
+      font-weight: 300;
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 24px;
+      padding: 20px;
+      border: 1px solid rgba(59, 130, 246, 0.15);
+    }
+
+    .pesan strong {
+      color: #60a5fa;
+      font-weight: 600;
+    }
+
+    .btn-kejutan {
+      background: linear-gradient(135deg, #60a5fa, #2563eb);
+      border: none;
+      padding: 16px 40px;
+      border-radius: 60px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s ease;
+      box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+      margin-top: 15px;
+      letter-spacing: 1px;
+    }
+
+    .btn-kejutan:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 35px rgba(59, 130, 246, 0.6);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #60a5fa, #2563eb);
+      border: none;
+      padding: 14px 40px;
+      border-radius: 60px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s ease;
+      box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+      margin-top: 15px;
+      letter-spacing: 1px;
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 35px rgba(59, 130, 246, 0.6);
+    }
+
+    .kejutan-box {
+      margin-top: 25px;
+      padding: 20px;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px dashed rgba(59, 130, 246, 0.4);
+      display: none;
+      transition: 0.3s;
+    }
+
+    .kejutan-box.show {
+      display: block;
+      animation: fadeIn 0.8s ease;
+    }
+
+    .kejutan-box h3 {
+      color: #60a5fa;
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .kejutan-box p {
+      color: #bfdbfe;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .kejutan-box .love-icon {
+      font-size: 40px;
+      display: block;
+      margin: 10px auto;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ======================== */
+    /* KOTAK HADIAH BIRU LUCU */
+    /* ======================== */
+    .hadiah-section {
+      margin-top: 30px;
+      padding: 25px 20px;
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 30px;
+      border: 1px solid rgba(59, 130, 246, 0.2);
+    }
+
+    .hadiah-section h3 {
+      color: #60a5fa;
+      font-size: 1.6rem;
+      margin-bottom: 5px;
+    }
+
+    .hadiah-section .sub-hadiah {
+      color: #93c5fd;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+
+    .kotak-hadiah-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .kotak-hadiah {
+      width: 130px;
+      height: 140px;
+      background: linear-gradient(145deg, #1a2a5a, #0d1b3e);
+      border-radius: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      transition: 0.3s ease;
+      border: 2px solid rgba(59, 130, 246, 0.3);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .kotak-hadiah::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(59,130,246,0.05), transparent 70%);
+      animation: shimmer 4s infinite linear;
+    }
+
+    @keyframes shimmer {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .kotak-hadiah:hover {
+      transform: translateY(-10px) scale(1.02);
+      border-color: #3b82f6;
+      box-shadow: 0 15px 35px rgba(59, 130, 246, 0.3);
+    }
+
+    .kotak-hadiah .icon {
+      font-size: 45px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .kotak-hadiah .label {
+      color: #bfdbfe;
+      font-size: 0.8rem;
+      margin-top: 8px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .kotak-hadiah .label small {
+      display: block;
+      font-size: 0.6rem;
+      color: #60a5fa;
+      margin-top: 2px;
+    }
+
+    .kotak-hadiah .pita {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 20px;
+      animation: bouncePita 2s infinite ease-in-out;
+    }
+
+    @keyframes bouncePita {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(15deg); }
+    }
+
+    /* ======================== */
+    /* INTRO */
+    /* ======================== */
+    #introOverlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 20, 0.96);
+      backdrop-filter: blur(14px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      flex-direction: column;
+      color: white;
+      padding: 20px;
+      transition: opacity 1s ease;
+    }
+
+    #introOverlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    #introOverlay h1 {
+      font-size: 2.8rem;
+      background: linear-gradient(135deg, #93c5fd, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    #introOverlay p {
+      font-size: 1.1rem;
+      color: #bfdbfe;
+      margin-top: 10px;
+      max-width: 500px;
+      text-align: center;
+      line-height: 1.8;
+    }
+
+    .intro-form {
+      margin-top: 25px;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .intro-form input {
+      width: 100%;
+      padding: 14px 18px;
+      margin: 8px 0;
+      border-radius: 20px;
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      font-size: 1rem;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .intro-form input:focus {
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+    }
+
+    .intro-form input::placeholder {
+      color: #5a7a9a;
+    }
+
+    .intro-form .btn-masuk {
+      width: 100%;
+      margin-top: 15px;
+      background: linear-gradient(135deg, #60a5fa, #2563eb);
+      border: none;
+      padding: 16px;
+      border-radius: 60px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+    }
+
+    .intro-form .btn-masuk:hover {
+      transform: scale(1.02);
+      box-shadow: 0 10px 35px rgba(59, 130, 246, 0.6);
+    }
+
+    /* ======================== */
+    /* ANIMASI FLOATING */
+    /* ======================== */
+    .balloon {
+      position: fixed;
+      font-size: 40px;
+      animation: floatUp linear infinite;
+      opacity: 0.5;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0.7;
+      }
+      100% {
+        transform: translateY(-10vh) rotate(720deg);
+        opacity: 0.1;
+      }
+    }
+
+    .love-blue {
+      position: fixed;
+      font-size: 30px;
+      animation: floatLove linear infinite;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.6;
+    }
+
+    @keyframes floatLove {
+      0% {
+        transform: translateY(100vh) scale(0.5) rotate(0deg);
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(-10vh) scale(1.2) rotate(360deg);
+        opacity: 0.1;
+      }
+    }
+
+    /* ======================== */
+    /* RESPONSIVE */
+    /* ======================== */
+    @media (max-width: 500px) {
+      h1 { font-size: 2.2rem; }
+      .nama-pacar { font-size: 1.8rem; }
+      .cake-icon { font-size: 70px; }
+      .pesan { font-size: 1rem; }
+      .btn-kejutan { padding: 14px 30px; font-size: 1rem; }
+      .kotak-hadiah { width: 100px; height: 110px; }
+      .kotak-hadiah .icon { font-size: 35px; }
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- INTRO OVERLAY (ISI NAMA + TANGGAL LAHIR) -->
+  <!-- ============================================================ -->
+  <div id="introOverlay">
+    <h1>🎂 Happy Birthday!</h1>
+    <p>
+      Hai sayangkuu... 💙<br />
+      Sebelum masuk, aku mau tahu dulu nih...<br />
+      Isi data di bawah ini ya!
+    </p>
+
+    <div class="intro-form">
+      <input type="text" id="inputNama" placeholder="Nama lengkap kamu..." />
+      <input type="date" id="inputTanggal" placeholder="Tanggal lahir" />
+      <input type="number" id="inputTahun" placeholder="Tahun lahir (contoh: 2000)" />
+      <button class="btn-masuk" id="btnMasuk">💙 Masuk ke Kejutan</button>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- CARD UTAMA -->
+  <!-- ============================================================ -->
+  <div class="card" id="mainCard" style="display:none;">
+
+    <span class="cake-icon">🎂</span>
+    <h1>✨ Happy Birthday ✨</h1>
+    <div class="gold-line"></div>
+
+    <!-- NAMA PACAR + USIA -->
+    <div class="nama-pacar" id="namaPacarDisplay">
+      Untuk <span id="namaPacar">Cantikku</span> 💙
+    </div>
+    <div style="color: #93c5fd; font-size: 0.9rem; margin-bottom: 15px;" id="usiaDisplay">
+      🎂 Usia: -- tahun
+    </div>
+
+    <!-- PESAN UCAPAN HBD (PANJANG) -->
+    <div class="pesan" id="pesanUltah">
+      <strong>💙 Selamat ulang tahun, sayang! 💙</strong><br><br>
+      Hari ini adalah hari yang paling aku tunggu-tunggu sepanjang tahun. Bukan karena aku suka ultah, tapi karena di hari ini lah lahir seseorang yang paling berharga di hidupku. Seseorang yang mengubah segalanya jadi lebih indah, lebih berwarna, lebih bermakna.<br><br>
+      Sejak pertama kali aku melihatmu, aku tahu kalau kamu itu istimewa. Senyummu, tawamu, caramu bicara — semuanya bikin aku jatuh cinta berkali-kali. Setiap hari bersamamu adalah hadiah buat aku, dan aku nggak pernah bosan ngucapin syukur punya kamu.<br><br>
+      Hari ini, di hari ulang tahunmu, aku cuma mau bilang: kamu luar biasa. Kamu kuat, kamu cantik, kamu hebat. Dan aku akan selalu ada buat kamu, di saat susah maupun senang, di saat senyum maupun air mata.<br><br>
+      Semoga di usia baru ini, semua doa dan mimpi indahmu terkabul. Semoga kamu selalu dikelilingi oleh kebahagiaan, kesehatan, dan cinta yang tulus. Karena kamu pantas mendapatkan semua itu, sayang.<br><br>
+      I love you more than words can say. 💙<br>
+      <span style="font-size: 0.9rem; color: #93c5fd;">— Dari seseorang yang selalu di sampingmu</span>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- KOTAK HADIAH LUCU BIRU (ISI DI CHAT) -->
+    <!-- ============================================================ -->
+    <div class="hadiah-section">
+      <h3>💙 Kotak Hadiah</h3>
+      <div class="sub-hadiah">Klik salah satu kotak di bawah ini, nanti chat aku buat ambil hadiahnya! 🎁</div>
+
+      <div class="kotak-hadiah-container">
+        <div class="kotak-hadiah" data-hadiah="1">
+          <span class="pita">🎀</span>
+          <span class="icon">💙</span>
+          <span class="label">Hadiah 1 <small>Klik aku!</small></span>
+        </div>
+        <div class="kotak-hadiah" data-hadiah="2">
+          <span class="pita">🎀</span>
+          <span class="icon">💙</span>
+          <span class="label">Hadiah 2 <small>Klik aku!</small></span>
+        </div>
+        <div class="kotak-hadiah" data-hadiah="3">
+          <span class="pita">🎀</span>
+          <span class="icon">💙</span>
+          <span class="label">Hadiah 3 <small>Klik aku!</small></span>
+        </div>
+        <div class="kotak-hadiah" data-hadiah="4">
+          <span class="pita">🎀</span>
+          <span class="icon">💙</span>
+          <span class="label">Hadiah 4 <small>Klik aku!</small></span>
+        </div>
+        <div class="kotak-hadiah" data-hadiah="5">
+          <span class="pita">🎀</span>
+          <span class="icon">💙</span>
+          <span class="label">Hadiah 5 <small>Klik aku!</small></span>
+        </div>
+        <div class="kotak-hadiah" data-hadiah="6">
+          <span class="pita">🎀</span>
+          <span class="icon">💙</span>
+          <span class="label">Hadiah 6 <small>Klik aku!</small></span>
+        </div>
+      </div>
+
+      <!-- Hasil klik hadiah -->
+      <div id="hadiahResult" style="margin-top:20px; color:#bfdbfe; font-size:1rem; background:rgba(0,0,0,0.2); padding:16px; border-radius:20px; border:1px solid rgba(59,130,246,0.2);">
+        💙 Klik salah satu kotak hadiah di atas!
+      </div>
+    </div>
+
+    <!-- Tombol kejutan (surat cinta) -->
+    <button class="btn-kejutan" id="btnKejutan">💙 Klik untuk Surat Cinta</button>
+
+    <div class="kejutan-box" id="kejutanBox">
+      <span class="love-icon">💙</span>
+      <h3>💌 SURAT CINTA 💌</h3>
+      <p id="suratCinta">
+        Sayangku,<br><br>
+        Setiap hari bersamamu adalah hari yang berharga. Tapi hari ini, hari ulang tahunmu, rasanya beda. Ini hari yang mengingatkanku betapa beruntungnya aku memiliki kamu di hidupku.<br><br>
+        Kamu bukan cuma pacarku. Kamu adalah rumah bagiku, tempat aku pulang setelah lelah. Kamu adalah alasan aku tersenyum setiap pagi dan tenang setiap malam. Kamu adalah semuanya, sayang.<br><br>
+        Aku berjanji: aku akan selalu ada buatmu. Aku akan menjaga hatimu, menghargai dirimu, dan mencintaimu tulus setiap hari. Bukan cuma hari ini, tapi selamanya.<br><br>
+        Selamat ulang tahun, cinta. Aku sayang kamu. 💙
+      </p>
+    </div>
+
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- SCRIPT -->
+  <!-- ============================================================ -->
+  <script>
+    // ==========================================
+    // 1. INTRO - AMBIL DATA + VALIDASI
+    // ==========================================
+    document.getElementById('btnMasuk').addEventListener('click', function () {
+      const nama = document.getElementById('inputNama').value.trim();
+      const tanggal = document.getElementById('inputTanggal').value;
+      const tahun = document.getElementById('inputTahun').value.trim();
+
+      if (!nama || !tanggal || !tahun) {
+        alert('💙 Isi semua data dulu ya sayang! Nama, tanggal lahir, dan tahun lahir.');
+        return;
+      }
+
+      // Hitung usia
+      const tahunLahir = parseInt(tahun);
+      const tahunSekarang = new Date().getFullYear();
+      const usia = tahunSekarang - tahunLahir;
+
+      // Tampilkan nama di card
+      document.getElementById('namaPacar').textContent = nama;
+      document.getElementById('usiaDisplay').textContent = `🎂 Usia: ${usia} tahun (lahir ${tanggal})`;
+
+      // Sembunyikan intro
+      document.getElementById('introOverlay').classList.add('hidden');
+      document.getElementById('mainCard').style.display = 'block';
+
+      // Mulai animasi
+      setTimeout(() => {
+        generateLoveBlue();
+        generateBalloons();
+      }, 300);
+    });
+
+    // ==========================================
+    // 2. FLOATING LOVE BIRU + BALLOON
+    // ==========================================
+    function generateLoveBlue() {
+      const loveEmojis = ['💙', '💙', '💙', '💙', '💙', '💙', '💙'];
+      for (let i = 0; i < 45; i++) {
+        const el = document.createElement('div');
+        el.className = 'love-blue';
+        el.textContent = loveEmojis[Math.floor(Math.random() * loveEmojis.length)];
+        el.style.left = Math.random() * 100 + '%';
+        el.style.fontSize = (Math.random() * 28 + 20) + 'px';
+        el.style.animationDuration = (Math.random() * 12 + 12) + 's';
+        el.style.animationDelay = (Math.random() * 18) + 's';
+        document.body.appendChild(el);
+      }
+    }
+
+    function generateBalloons() {
+      const emojis = ['🎈', '🎉', '✨', '🌟', '🎊', '💙', '🌸', '🥳'];
+      for (let i = 0; i < 30; i++) {
+        const el = document.createElement('div');
+        el.className = 'balloon';
+        el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        el.style.left = Math.random() * 100 + '%';
+        el.style.fontSize = (Math.random() * 30 + 24) + 'px';
+        el.style.animationDuration = (Math.random() * 10 + 10) + 's';
+        el.style.animationDelay = (Math.random() * 15) + 's';
+        document.body.appendChild(el);
+      }
+    }
+
+    // ==========================================
+    // 3. SURAT CINTA (KEJUTAN)
+    // ==========================================
+    const btn = document.getElementById('btnKejutan');
+    const box = document.getElementById('kejutanBox');
+
+    btn.addEventListener('click', () => {
+      box.classList.toggle('show');
+      if (box.classList.contains('show')) {
+        btn.textContent = '💙 Tutup Surat';
+        document.querySelector('.card').style.boxShadow =
+          '0 30px 60px rgba(0,0,0,0.7), 0 0 0 2px rgba(59,130,246,0.6), 0 0 40px rgba(59,130,246,0.2)';
+      } else {
+        btn.textContent = '💙 Klik untuk Surat Cinta';
+        document.querySelector('.card').style.boxShadow =
+          '0 30px 60px rgba(0,0,0,0.7), 0 0 0 1px rgba(59,130,246,0.2)';
+      }
+    });
+
+    // ==========================================
+    // 4. KOTAK HADIAH (ARAHKAN KE CHAT)
+    // ==========================================
+    const hadiahItems = document.querySelectorAll('.kotak-hadiah');
+    const hadiahResult = document.getElementById('hadiahResult');
+
+    hadiahItems.forEach((item, index) => {
+      item.addEventListener('click', function () {
+        const nomor = this.dataset.hadiah;
+        hadiahResult.innerHTML = `
+          💙 <strong style="color:#60a5fa;">Kotak Hadiah #${nomor}</strong> berhasil dibuka! 🎁<br>
+          <span style="font-size:1rem; color:#93c5fd;">
+            Sekarang chat aku di WhatsApp buat ambil hadiahnya ya sayang! 💬
+          </span>
+          <br><br>
+          <a href="https://wa.me/62895322737433?text=Hai sayang! Aku mau ambil hadiah #${nomor} 🎁"
+             target="_blank"
+             style="display:inline-block; background:linear-gradient(135deg,#60a5fa,#2563eb); color:#fff; padding:12px 30px; border-radius:60px; text-decoration:none; font-weight:bold; margin-top:10px;">
+             💬 Chat Sekarang
+          </a>
+        `;
+        hadiahResult.style.border = '1px solid #3b82f6';
+        hadiahResult.style.borderRadius = '20px';
+        hadiahResult.style.padding = '16px';
+
+        // Efek kotak
+        this.style.transform = 'scale(1.1)';
+        this.style.borderColor = '#3b82f6';
+        this.style.background = 'linear-gradient(145deg, #1a3a6a, #0d1b4e)';
+        setTimeout(() => {
+          this.style.transform = 'scale(1)';
+        }, 300);
+      });
+    });
+
+    // ==========================================
+    // 5. GANTI NOMOR WHATSAPP (EDIT DI SINI)
+    // ==========================================
+    // Ganti 62895322737433 dengan nomor WhatsApp kamu yang asli
+    // Contoh: 62895322737433 (pakai kode negara 62, tanpa 0 di depan)
+
+    // Catatan: Kode udah otomatis di atas pake nomor 62895322737433,
+    // tinggal ganti aja di bagian <a href="https://wa.me/...">
+    // Cari "62895322737433" di kode HTML, ganti dengan nomor asli kamu.
+  </script>
+</body>
+</html>
